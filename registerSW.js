@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/studybunny-app/sw.js', { scope: '/studybunny-app/' })})}
