@@ -1,0 +1,1 @@
+import{t as e}from"./index-BjrXH191.js";var t=null;async function n(){return t||(t=await e(()=>import(`./pdf-B6WRkujM.js`),[]),t.GlobalWorkerOptions.workerSrc=new URL(`/studybunny-app/assets/pdf.worker.min-CIqJB0yW.mjs`,``+import.meta.url).toString()),t}async function r(e){return(await n()).getDocument({data:new Uint8Array(e.slice(0))}).promise}export{r as openPdf};
