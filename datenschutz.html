@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutz · Studybunny</title>
+<link rel="icon" href="icons/favicon-64.png">
+<style>
+  :root { color-scheme: light; --ink: #4a3a3f; --soft: #7a6870; --blush: #fdeef1; --line: #ead9de; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: #fff; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+  header { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; }
+  header img { height: 48px; }
+  h1 { font-size: 32px; line-height: 1.1; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 32px 0 8px; }
+  p, li { color: var(--ink); }
+  .meta { color: var(--soft); font-size: 15px; }
+  .box { background: var(--blush); border: 1px solid var(--line); border-radius: 16px; padding: 16px 20px; }
+  a { color: #8a4f5c; }
+</style>
+</head>
+<body>
+<main>
+  <header><img src="brand/bunny-head.png" alt=""><strong>Studybunny</strong></header>
+  <h1>Datenschutzerklärung</h1>
+  <p class="meta">Stand: 8. Dezember 2026</p>
+
+  <div class="box">
+    <p><strong>Kurz gesagt:</strong> Deine Aufgaben, Termine, Fächer und Dateien liegen auf deinem Gerät und – wenn du dich mit Google anmeldest – in deinem eigenen Google Drive. Studybunny zeigt keine Werbung, verkauft keine Daten und nutzt keine Tracker.</p>
+  </div>
+
+  <h2>Wer ist verantwortlich?</h2>
+  <p>Studybunny ist ein privates, nicht-kommerzielles Projekt einer Studentin. Kontakt: über die Support-E-Mail-Adresse, die Google beim Anmelden mit Google anzeigt.</p>
+
+  <h2>Welche Daten wo liegen</h2>
+  <ul>
+    <li><strong>Auf deinem Gerät</strong> (Browser-Speicher): Aufgaben, Termine, Fächer, Dateien, Lernkarten, Notizen, Einstellungen.</li>
+    <li><strong>In deinem Google Drive</strong> (nur wenn du dich mit Google anmeldest): eine Kopie dieser Daten im Ordner „Studybunny“, damit alle deine Geräte denselben Stand haben. Studybunny nutzt dafür die Berechtigung <code>drive.file</code> und sieht nur Dateien, die es selbst angelegt hat – nicht den Rest deines Drives.</li>
+    <li><strong>Google Kalender</strong> (nur wenn du ihn verbindest): Studybunny liest deine Termine (Berechtigung <code>calendar.readonly</code>), um sie im Planer anzuzeigen. Es ändert nichts in deinem Kalender.</li>
+    <li><strong>Auf dem Studybunny-Server</strong> (Cloudflare): dein Benutzername, deine Freundschaften, Nachrichten an Freunde und – nur wenn du es einschaltest – die Termine der nächsten vier Wochen, die Freunde sehen dürfen (wahlweise nur „beschäftigt“ oder mit Titel). Zur Anmeldung wird deine Google-Konto-ID verwendet; deine E-Mail-Adresse wird dort nicht gespeichert.</li>
+    <li><strong>Kalender-Links</strong> (Apple, Moodle, Skello …): werden über den Studybunny-Server abgerufen und nur an dein Gerät weitergegeben, nicht gespeichert.</li>
+    <li><strong>KI-Funktionen</strong> (z. B. „Mit KI ordnen“, Lernkarten): Der Text, den du dafür auswählst (Dateinamen, Folientext), wird zur Verarbeitung an Cloudflare Workers AI bzw. Anthropic geschickt und nicht zum Training verwendet. Pro Gerät wird gezählt, wie oft die KI am Tag genutzt wird.</li>
+  </ul>
+
+  <h2>Nutzung von Google-Daten</h2>
+  <p>Die Nutzung und Übertragung von Informationen, die Studybunny über Google-APIs erhält, entspricht der <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use). Google-Daten werden ausschließlich für die genannten Funktionen verwendet, nicht an Dritte verkauft, nicht für Werbung genutzt und nicht von Menschen gelesen.</p>
+
+  <h2>Dienstleister</h2>
+  <ul>
+    <li>GitHub Pages (Auslieferung der App)</li>
+    <li>Google (Anmeldung, Google Drive, Google Kalender)</li>
+    <li>Cloudflare (Studybunny-Server, Freunde-Funktion, kostenlose KI)</li>
+    <li>Anthropic (KI, nur falls aktiviert)</li>
+  </ul>
+
+  <h2>Löschen und Kontrolle</h2>
+  <ul>
+    <li>Alle Daten auf dem Gerät: in der App unter <em>Mehr → Alles löschen</em>.</li>
+    <li>Google-Drive-Kopie: Ordner „Studybunny“ in deinem Google Drive löschen; Zugriff entziehen unter <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    <li>Benutzername, Freundschaften, Nachrichten und geteilter Kalender: in der App unter <em>Freunde → Konto bei Studybunny löschen</em>.</li>
+  </ul>
+
+  <h2>Deine Rechte</h2>
+  <p>Du hast nach der DSGVO das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren.</p>
+
+  <p class="meta"><a href="./">Zurück zu Studybunny</a> · <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a></p>
+</main>
+</body>
+</html>
